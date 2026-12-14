@@ -1,10 +1,10 @@
-![Inferno Window Man Logo](/assets/infernos-window-man-icon.png)
+![Inferno Window Man Logo](/infernos-window-man/assets/infernos-window-man-icon.png)
 
 # Inferno Window Man
 
 Inferno Windows Man is a simple Inferno OS style windows resizing utility that lets you draw a box to resize any window!!
 
-![Inferno Window Man Showcase](/assets/infernos-window-man-usage.gif?raw=true)
+![Inferno Window Man Showcase](/infernos-window-man/assets/infernos-window-man-usage.gif?raw=true)
 
 ## Usage
 
